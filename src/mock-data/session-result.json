@@ -1,21 +1,452 @@
-{
-  "questionId": "q1",
-  "questionText": "API latency is variable & app is sluggish. How do you design UI safely?",
-  "companyName": "PhonePe",
-  "smartSummary": {
-    "whatWorkedWell": [
-      "Add your bullet points here based on the Figma"
+[
+  {
+    "questionId": "q1",
+    "questionText": "API latency is variable & app is sluggish. How do you design UI safely?",
+    "companyName": "PhonePe",
+    "companyLogoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4x8kSTmPUq4PFzl4HNT0gObFuEhivHOFYg&s",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Correctly explained skeleton loading patterns",
+        "Demonstrated understanding of timeout handling",
+        "Proposed effective caching strategies",
+        "Discussed optimistic UI updates",
+        "Good knowledge of error recovery states"
+      ],
+      "overallTakeaways": [
+        "Strong foundation in handling network uncertainty",
+        "Need to explore more about fallback UI patterns",
+        "Consider learning about progressive enhancement",
+        "Practice designing for various network speeds",
+        "Study circular loading animations best practices"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "00:37",
+        "description": "Correctly explained how skeleton screens provide better UX than spinners.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:03",
+        "description": "Clearly articulated the importance of visual feedback during API calls.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:37",
+        "description": "Proposed implementing exponential backoff for retries.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:40",
+        "description": "Accurately described timeout management strategies.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:28",
+        "description": "Struggled to explain stale-while-revalidate pattern.",
+        "type": "negative"
+      }
     ],
-    "overallTakeaways": [
-      "Add your bullet points here based on the Figma"
-    ]
+    "audioDurationSeconds": 312
   },
-  "keyMoments": [
-    {
-      "timestamp": "01:37",
-      "description": "Add key moment description here",
-      "type": "positive"
-    }
-  ],
-  "audioDurationSeconds": 312
-}
+  {
+    "questionId": "q2",
+    "questionText": "Design a highly available key-value store.",
+    "companyName": "Amazon",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Excellent understanding of replication strategies",
+        "Clear explanation of consistency models",
+        "Good knowledge of partition handling",
+        "Demonstrated awareness of CAP theorem",
+        "Strong grasp on sharding mechanisms"
+      ],
+      "overallTakeaways": [
+        "Deep understanding of distributed systems fundamentals",
+        "Consider exploring consensus protocols in detail",
+        "Practice designing for eventual consistency",
+        "Study bloom filters for optimization",
+        "Learn more about snapshot isolation"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "00:45",
+        "description": "Explained master-slave replication with clear examples.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:20",
+        "description": "Correctly identified trade-offs between consistency and availability.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:15",
+        "description": "Described consistent hashing algorithm effectively.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:00",
+        "description": "Proposed using write-ahead logging for durability.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "04:10",
+        "description": "Struggled with quorum-based read optimization.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 300
+  },
+  {
+    "questionId": "q3",
+    "questionText": "How would you handle concurrent transactions in a wallet system?",
+    "companyName": "PhonePe",
+    "companyLogoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4x8kSTmPUq4PFzl4HNT0gObFuEhivHOFYg&s",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Strong understanding of ACID properties",
+        "Clear explanation of pessimistic locking",
+        "Good knowledge of transaction isolation levels",
+        "Demonstrated understanding of deadlock prevention",
+        "Excellent grasp on rollback mechanisms"
+      ],
+      "overallTakeaways": [
+        "Great foundation in financial transaction handling",
+        "Explore optimistic locking patterns further",
+        "Study conflict resolution strategies",
+        "Practice designing idempotent operations",
+        "Learn about two-phase commit protocols"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "00:50",
+        "description": "Properly explained atomicity importance in transactions.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:25",
+        "description": "Clearly described isolation levels and their purposes.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:05",
+        "description": "Proposed using distributed locks for concurrent access.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:10",
+        "description": "Correctly identified race conditions in concurrent scenarios.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:45",
+        "description": "Didn't mention snapshot isolation as an alternative.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 240
+  },
+  {
+    "questionId": "q4",
+    "questionText": "Explain how you would implement an autocomplete system.",
+    "companyName": "Google",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/3840px-Google_%22G%22_logo.svg.png",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Strong grasp on trie data structure",
+        "Good explanation of prefix matching",
+        "Clear knowledge of caching strategies",
+        "Demonstrated understanding of relevance ranking",
+        "Good approach to handling typos"
+      ],
+      "overallTakeaways": [
+        "Excellent foundation in search optimization",
+        "Explore machine learning based ranking",
+        "Study phonetic matching algorithms",
+        "Practice implementing BK-trees for typo tolerance",
+        "Learn about contextual ranking models"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "00:30",
+        "description": "Correctly explained trie structure advantages.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:15",
+        "description": "Proposed using bloom filters for fast lookups.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:00",
+        "description": "Explained fuzzy matching for typo tolerance.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:45",
+        "description": "Described ranking based on frequency and recency.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:20",
+        "description": "Limited discussion on distributed autocomplete.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 180
+  },
+  {
+    "questionId": "q5",
+    "questionText": "Design a task scheduler for distributed systems.",
+    "companyName": "Microsoft",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/500px-Microsoft_logo.svg.png",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Excellent understanding of scheduling algorithms",
+        "Clear explanation of job queues",
+        "Good knowledge of failure handling",
+        "Demonstrated awareness of load balancing",
+        "Strong grasp on retry mechanisms"
+      ],
+      "overallTakeaways": [
+        "Deep understanding of distributed task execution",
+        "Explore priority queue implementations",
+        "Study backoff strategies in detail",
+        "Practice designing for at-least-once semantics",
+        "Learn about checkpoint and recovery"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "01:00",
+        "description": "Explained work-stealing algorithm effectively.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:50",
+        "description": "Proposed using Apache Kafka for task queuing.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:30",
+        "description": "Described heartbeat mechanism for health checks.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:40",
+        "description": "Correctly identified single-point-of-failure risks.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "04:25",
+        "description": "Insufficient discussion on cascading failures.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 300
+  },
+  {
+    "questionId": "q6",
+    "questionText": "Design a real-time social feed notification system at scale.",
+    "companyName": "Facebook",
+    "companyLogoUrl": "https://img.freepik.com/premium-vector/meta-company-logo_265339-667.jpg?semt=ais_incoming&w=740&q=80",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Strong understanding of WebSocket architecture",
+        "Clear explanation of fan-out mechanisms",
+        "Good knowledge of event deduplication",
+        "Demonstrated awareness of fanout on read vs write",
+        "Excellent grasp on message batching"
+      ],
+      "overallTakeaways": [
+        "Great foundation in real-time systems",
+        "Explore message ordering guarantees",
+        "Study activity stream design patterns",
+        "Practice implementing efficient delivery",
+        "Learn about push notification optimization"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "00:40",
+        "description": "Correctly explained fan-out problem at scale.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:30",
+        "description": "Proposed using Redis for real-time processing.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:15",
+        "description": "Described deduplication strategy using bloom filters.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:00",
+        "description": "Correctly addressed latency concerns.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:50",
+        "description": "Didn't mention message ordering guarantees.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 300
+  },
+  {
+    "questionId": "q7",
+    "questionText": "How would you design an inventory management system for e-commerce?",
+    "companyName": "Amazon",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Good understanding of stock synchronization",
+        "Clear explanation of overselling prevention",
+        "Knowledge of inventory partitioning",
+        "Demonstrated awareness of reservation systems",
+        "Good grasp on consistency requirements"
+      ],
+      "overallTakeaways": [
+        "Solid foundation in e-commerce systems",
+        "Explore event sourcing for audit trails",
+        "Study reservation TTL strategies",
+        "Practice designing for multi-warehouse systems",
+        "Learn about demand forecasting integration"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "00:45",
+        "description": "Explained real-time stock synchronization.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:35",
+        "description": "Proposed reservation-based inventory model.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:20",
+        "description": "Described handling multi-region inventory.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:10",
+        "description": "Correctly identified double-booking risks.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:55",
+        "description": "Limited discussion on analytics integration.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 240
+  },
+  {
+    "questionId": "q8",
+    "questionText": "Design a distributed cache system for handling video streaming metadata.",
+    "companyName": "Facebook",
+    "companyLogoUrl": "https://img.freepik.com/premium-vector/meta-company-logo_265339-667.jpg?semt=ais_incoming&w=740&q=80",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Strong understanding of cache invalidation",
+        "Clear explanation of TTL strategies",
+        "Good knowledge of cache hierarchies",
+        "Demonstrated awareness of write-through vs write-back",
+        "Excellent grasp on eviction policies"
+      ],
+      "overallTakeaways": [
+        "Great foundation in caching systems",
+        "Explore stampede prevention techniques",
+        "Study cache coherence protocols",
+        "Practice designing for high-throughput",
+        "Learn about predictive cache warming"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "01:00",
+        "description": "Explained LRU eviction policy effectively.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:45",
+        "description": "Proposed using Memcached for distributed caching.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:30",
+        "description": "Described cache warming strategies.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:15",
+        "description": "Correctly handled cache stampede scenario.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "04:00",
+        "description": "Insufficient detail on consistency models.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 300
+  },
+  {
+    "questionId": "q9",
+    "questionText": "Design a rate-limiting system for API gateway in a microservices architecture.",
+    "companyName": "Microsoft",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/500px-Microsoft_logo.svg.png",
+    "smartSummary": {
+      "whatWorkedWell": [
+        "Excellent understanding of token bucket algorithm",
+        "Clear explanation of sliding window approach",
+        "Good knowledge of per-user vs per-IP limiting",
+        "Demonstrated awareness of distributed rate limiting",
+        "Strong grasp on graceful degradation"
+      ],
+      "overallTakeaways": [
+        "Deep understanding of API protection strategies",
+        "Explore adaptive rate limiting approaches",
+        "Study quota management systems",
+        "Practice designing for fair resource allocation",
+        "Learn about DDoS mitigation techniques"
+      ]
+    },
+    "keyMoments": [
+      {
+        "timestamp": "00:50",
+        "description": "Correctly explained token bucket implementation.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "01:40",
+        "description": "Proposed using Redis for distributed state.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "02:25",
+        "description": "Described per-user and per-IP rate limiting.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "03:15",
+        "description": "Correctly addressed clock skew issues.",
+        "type": "positive"
+      },
+      {
+        "timestamp": "04:00",
+        "description": "Limited discussion on priority levels.",
+        "type": "negative"
+      }
+    ],
+    "audioDurationSeconds": 240
+  }
+]

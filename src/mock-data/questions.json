@@ -4,9 +4,89 @@
     "questionNumber": 1,
     "companyId": "1",
     "companyName": "PhonePe",
-    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/PhonePe_Logo.svg/512px-PhonePe_Logo.svg.png",
+    "companyLogoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4x8kSTmPUq4PFzl4HNT0gObFuEhivHOFYg&s",
     "text": "API latency is variable & app is sluggish. How do you design UI safely?",
     "durationMinutes": 2,
     "completedTodayCount": 2312
+  },
+  {
+    "id": "q2",
+    "questionNumber": 2,
+    "companyId": "2",
+    "companyName": "Amazon",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png",
+    "text": "Design a highly available key-value store.",
+    "durationMinutes": 5,
+    "completedTodayCount": 890
+  },
+  {
+    "id": "q3",
+    "questionNumber": 3,
+    "companyId": "1",
+    "companyName": "PhonePe",
+    "companyLogoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4x8kSTmPUq4PFzl4HNT0gObFuEhivHOFYg&s",
+    "text": "How would you handle concurrent transactions in a wallet system?",
+    "durationMinutes": 4,
+    "completedTodayCount": 2312
+  },
+  {
+    "id": "q4",
+    "questionNumber": 4,
+    "companyId": "3",
+    "companyName": "Google",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/3840px-Google_%22G%22_logo.svg.png",
+    "text": "Explain how you would implement an autocomplete system.",
+    "durationMinutes": 3,
+    "completedTodayCount": 1800
+  },
+  {
+    "id": "q5",
+    "questionNumber": 5,
+    "companyId": "4",
+    "companyName": "Microsoft",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/500px-Microsoft_logo.svg.png",
+    "text": "Design a task scheduler for distributed systems.",
+    "durationMinutes": 5,
+    "completedTodayCount": 1100
+  },
+  {
+    "id": "q6",
+    "questionNumber": 6,
+    "companyId": "3",
+    "companyName": "Facebook",
+    "companyLogoUrl": "https://img.freepik.com/premium-vector/meta-company-logo_265339-667.jpg?semt=ais_incoming&w=740&q=80",
+    "text": "Design a real-time social feed notification system at scale.",
+    "durationMinutes": 5,
+    "completedTodayCount": 2100
+  },
+  {
+    "id": "q7",
+    "questionNumber": 7,
+    "companyId": "2",
+    "companyName": "Amazon",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png",
+    "text": "How would you design an inventory management system for e-commerce?",
+    "durationMinutes": 4,
+    "completedTodayCount": 1450
+  },
+  {
+    "id": "q8",
+    "questionNumber": 8,
+    "companyId": "3",
+    "companyName": "Facebook",
+    "companyLogoUrl": "https://img.freepik.com/premium-vector/meta-company-logo_265339-667.jpg?semt=ais_incoming&w=740&q=80",
+    "text": "Design a distributed cache system for handling video streaming metadata.",
+    "durationMinutes": 5,
+    "completedTodayCount": 1950
+  },
+  {
+    "id": "q9",
+    "questionNumber": 9,
+    "companyId": "4",
+    "companyName": "Microsoft",
+    "companyLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/500px-Microsoft_logo.svg.png",
+    "text": "Design a rate-limiting system for API gateway in a microservices architecture.",
+    "durationMinutes": 4,
+    "completedTodayCount": 1600
   }
 ]

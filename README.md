@@ -342,7 +342,7 @@ Entirely optional — but they separate good submissions from great ones.
    - What you would improve with more time
    - Any assumptions about the Figma design
 
-**Deadline: 2 days from when you received this assignment.**
+**Deadline: 1 day from when you received this assignment.**
 
 ### Building the APK for Submission
 

@@ -15,6 +15,13 @@ export const palette = {
   orange60: "#EA580C",
   orange70: "#C2410C",
 
+  // Yellow/Gold (used in tooltips)
+  yellow50: "#FFC700",
+
+  // Browns
+  brown40: "#8B6508",
+  brown60: "#5C4304",
+
   // Greens (used on Feedback / Highlights screens)
   green10: "#F0FDF4",
   green20: "#DCFCE7",
@@ -22,6 +29,11 @@ export const palette = {
   green40: "#4ADE80",
   green50: "#22C55E",
   green60: "#16A34A",
+
+  // Teal/Cyan
+  teal10: "#F0FDFA",
+  teal40: "#4DDFB8",
+  teal50: "#38C7A0",
 
   // Grays
   gray10: "#F9FAFB",
@@ -68,6 +80,17 @@ export const colors = {
   successLight: palette.green10,
   error: "#EF4444",
   errorLight: "#FEF2F2",
+
+  // Teal accent (used in close button)
+  tealAccent: palette.teal40,
+  tealAccentDark: palette.teal50,
+
+  // Yellow accent (used in question tooltips)
+  yellowAccent: palette.yellow50,
+
+  // Brown accent (used in buttons)
+  brownAccent: palette.brown40,
+  brownAccentDark: palette.brown60,
 
   // Cards
   cardBackground: palette.white,

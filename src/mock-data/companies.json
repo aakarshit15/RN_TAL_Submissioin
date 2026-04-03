@@ -2,6 +2,21 @@
   {
     "id": "1",
     "name": "PhonePe",
-    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/PhonePe_Logo.svg/512px-PhonePe_Logo.svg.png"
+    "logoUrl": "C:/Projects/React-Native-Assignment/assets/phone_pe_logo.png"
+  },
+  {
+    "id": "2",
+    "name": "Amazon",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png"
+  },
+  {
+    "id": "3",
+    "name": "Google",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/3840px-Google_%22G%22_logo.svg.png"
+  },
+  {
+    "id": "4",
+    "name": "Microsoft",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Microsoft_icon.svg/1280px-Microsoft_icon.svg.png"
   }
 ]
